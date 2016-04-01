@@ -28,3 +28,4 @@ Estas imágenes no tienen el mismo significado para una persona que vive que en 
 
 **De este modo, el subtexto es algo que se debe tener muy en cuenta a la hora de analizar un texto en lingüística, puesto que influye significativamente en su interpretación.**
 
+__Esta es mi práctica 2 de LMWeb 2016__
