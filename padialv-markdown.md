@@ -1,4 +1,4 @@
-###El subtexto en lingüística
+##El subtexto en lingüística
 
 Todos tenemos más o menos claro lo que es un __texto__ y podríamos identificar uno sin mayor problema. En cambio, a la hora de definir qué es el __subtexto__ es posible que nos surjan varias dudas, y es que, a menos que estemos familiarizados con este tipo de términos, pocas veces hemos oído hablar del _subtexto_.
 
