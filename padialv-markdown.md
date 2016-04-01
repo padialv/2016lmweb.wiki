@@ -8,7 +8,7 @@ __El subtexto hace referencia a los factores ajenos al acto comunicativo que afe
 
 Vamos a verlo con un ejemplo:
 
-- Imaginemos ahora un chat con la siguiente conversación entre dos amigas de un pueblo de Madrid.
+- Imaginemos un chat con la siguiente conversación entre dos amigas de un pueblo de Madrid.
 
     ***B- ¿Te apetece quedar?***
 
@@ -17,4 +17,14 @@ Vamos a verlo con un ejemplo:
 
 A simple vista esta conversación parece que no tiene mucho sentido. Pese a que conocemos el **contexto** y la **situación**, el mensaje no está claro. Esto es porque ignoramos el subtexto.
 Sin embargo, si sabemos que en ese pueblo de Madrid hay un autobús cuyo número es el 82 y para delante de un parque que se llama Uno de Mayo, la conversación empieza a tener lógica.
+
+Veamos otro ejemplo:
+
+[Echa un vistazo a esta imagen](http://1.bp.blogspot.com/-A-SJ-gG6Yvs/UJJmcXt7-7I/AAAAAAAAFGs/LJPMJbGqfDg/s1600/davila211211b.jpg)
+
+[Y a esta otra](http://4.bp.blogspot.com/-TDJcKrdFPbM/UJJmWtoVn_I/AAAAAAAAFGM/HmAl0ONj2II/s1600/davila170812b.jpg)
+
+- Estas imágenes no tienen el mismo significado para una persona que vive que en –pongámosle- Tailandia que para una persona que vive en España. Probablemente, aunque se tradujera a cualquier otra lengua, la imagen seguiría careciendo de sentido si se desconoce cierta información. En este caso, el subtexto sería la actualidad española.
+
+**De este modo, el subtexto es algo que se debe tener muy en cuenta a la hora de analizar un texto en lingüística, puesto que influye significativamente en su interpretación.**
 
